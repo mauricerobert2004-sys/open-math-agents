@@ -1,0 +1,400 @@
+12:32:05 #189529 run b189529-e4b189481606.3: 68s  Tphases=pr=0 refs=66 decide=66 lint=66 end=68exit 0 
+12:32:11 #191334 run b191334-442d49149cc6-r1796991145.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:32:12 #180108 run b180108-6bce3b4529a6-r1796990369.3: 3s  Tphases=pr=1 end=3exit 0 
+12:32:12 #180648 run b180648-cb4dd758fd38-r1796990811.3: 4s  Tphases=pr=1 prfallback=2 end=4exit 0 
+12:32:17 #190517 run b190517-249199586767.3: 73s  Tphases=pr=0 refs=71 decide=71 lint=71 end=73exit 0 
+12:32:22 #191366 run b191366-96c4c5ada859.3: 2s  Tphases=pr=0 end=2exit 0 
+12:32:22 #191405 run b191405-dee2c49ec17f.3: 2s  Tphases=pr=0 end=1exit 0 
+12:32:27 #190850 run b190850-0c16349f8a36-r1796990661.3: 67s  Tphases=pr=0 refs=65 decide=66 lint=66 end=66exit 0 
+12:32:37 #190817 run b190817-dd9df17773be.3: 80s  Tphases=pr=0 refs=78 decide=79 lint=79 end=80exit 0 
+12:33:31 #191403 run b191403-a032559f68d2.3: 71s  Tphases=pr=0 refs=68 decide=68 lint=68 end=70exit 0 
+12:33:41 #191384 run b191384-a96d536c02ab.3: 81s  Tphases=pr=0 refs=80 decide=80 lint=80 end=81exit 0 
+12:33:44 queue: 43 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+12:32:21 #156274 run b156274-ed543b48287a-r1796984288.3: held (tools/merger_hold.txt), review slot left available
+12:33:47 #191408 run b191408-43f1828730bc.3: 1s  Tphases=pr=0 end=1exit 0 
+12:33:47 #191456 run b191456-e15242715113.3: 1s  Tphases=pr=0 end=1exit 0 
+12:33:47 #191476 run b191476-7e3dfeebf0df.3: 1s  Tphases=pr=0 end=1exit 0 
+12:33:48 #191585 run b191585-74313aea38b8.3: 1s  Tphases=pr=0 end=1exit 0 
+12:33:48 #191517 run b191517-9261c9a4c7d0.3: 2s  Tphases=pr=1 end=2exit 0 
+12:33:50 #187828 run b187828-f9578cb724f6.3: 372s group commit: 2 merges fetch=70.628471877s build=3.704300741s push=22.085674563s builder=index prefetch-delta ordinary-early=0s prebuilt=0 slot=3 requests=2 Tphases=pr=0 prquery=0 refs=56 decide=56 lintprep=105 indexed=106 lint=106 orderstart=106 orderclear=106 premerge=106 merged=371 end=372exit 0 merged by git
+12:33:52 #191735 run b191735-f139e31696a6.3: 1s  Tphases=pr=0 end=1exit 0 
+12:33:55 #189232 run b189232-000749e5c619.3: 234s  Tphases=pr=0 prquery=1 refs=46 decide=46 lintprep=51 indexed=51 lint=52 orderstart=52 orderunknown=66 premerge=66 merged=232 end=234exit 0 merged by git
+12:33:56 #191739 run b191739-ec75866ecbd9.3: 1s  Tphases=pr=0 end=1exit 0 
+12:33:57 #182887 run b182887-bbd698796067.3: 2s  Tphases=pr=0 end=2exit 0 
+12:34:28 #191810 run b191810-33cca1c3d6c7.3: 31s  Tphases=pr=0 refs=30 decide=30 lint=30 end=31exit 0 
+12:34:46 #191111 run b191111-d151af299933.3: 181s  Tphases=pr=0 prquery=1 refs=78 decide=79 lintprep=158 indexed=162 lint=163 earlyonmain=163 premerge=163 end=181exit 0 already on main
+12:35:16 #191592 run b191592-d25ec23d4813.3: 86s  Tphases=pr=0 refs=84 decide=85 lint=85 end=86exit 0 
+12:35:19 #191437 run b191437-b77162c47fd7.3: 93s  Tphases=pr=0 refs=92 decide=92 lint=92 end=92exit 0 REJECTED
+without a comment
+12:35:24 #191597 run b191597-4625373c98e2.3: 94s  Tphases=pr=0 refs=93 decide=94 lint=94 end=94exit 0 REJECTED
+without a comment
+12:35:25 #191710 run b191710-7191684799d8-r1796990364.3: 94s  Tphases=pr=1 refs=93 decide=93 lint=93 end=94exit 0 
+12:35:30 #191842 run b191842-e67527cb68ea.3: 92s  Tphases=pr=0 refs=92 decide=92 lint=92 end=92exit 0 REJECTED
+without a comment
+12:35:32 #191902 run b191902-6ee5a063e19d.3: 2s  Tphases=pr=0 end=1exit 0 
+12:35:32 #192019 run b192019-1d1483026a7b.3: 2s  Tphases=pr=0 end=1exit 0 
+12:35:33 #192158 run b192158-b1efa360b37f-r1796991013.3: 2s  Tphases=pr=0 end=1exit 0 
+12:35:33 #192222 run b192222-0918dd3d789d-r1796991013.3: 2s  Tphases=pr=0 end=1exit 0 
+12:35:33 #192224 run b192224-c770b7aef905.3: 2s  Tphases=pr=1 end=2exit 0 
+12:35:33 #192245 run b192245-af81411a7dcc.3: 2s  Tphases=pr=0 end=1exit 0 
+12:35:36 #192475 run b192475-ce460b979830.3: 2s  Tphases=pr=0 end=1exit 0 
+12:35:36 #192283 run b192283-f2b53eada67a-r1796990477.3: 2s  Tphases=pr=0 end=2exit 0 
+12:35:36 #192269 run b192269-f1fb394ee589.3: 2s  Tphases=pr=0 end=2exit 0 
+12:35:36 #192325 run b192325-0ad1c112b37b.3: 2s  Tphases=pr=0 end=2exit 0 
+12:35:36 #192480 run b192480-860e2c92a5a8.3: 1s  Tphases=pr=0 end=1exit 0 
+12:35:41 #192611 run b192611-361572fced81.3: 1s  Tphases=pr=0 end=1exit 0 
+12:35:42 #192618 run b192618-40db39b14791.3: 1s  Tphases=pr=0 end=1exit 0 
+12:35:42 #192749 run b192749-2c5dee3505ca-r1796990748.3: 1s  Tphases=pr=0 end=1exit 0 
+12:35:45 #192771 run b192771-bc89283038b7.3: 1s  Tphases=pr=0 end=1exit 0 
+12:35:45 #192844 run b192844-8896d9d5615d-r1796990747.3: 2s  Tphases=pr=1 end=2exit 0 
+12:35:45 #192870 run b192870-780b5aa01590-r1796990791.3: 2s  Tphases=pr=0 end=1exit 0 
+12:36:15 #191505 run b191505-87893f1b26da.3: 149s  Tphases=pr=0 prquery=1 refs=93 decide=93 lintprep=142 indexed=143 lint=145 end=149exit 0 REJECTED
+12:36:47 #193109 run b193109-4bb88ced645d.3: 2s  Tphases=pr=0 end=2exit 0 
+12:36:49 #193108 run b193108-d8780fe6f0eb.3: 4s  Tphases=pr=0 end=4exit 0 
+12:36:56 #191912 run b191912-a2b38fc34cab-r1796990812.3: 86s  Tphases=pr=1 refs=85 decide=86 lint=86 end=86exit 0 REJECTED
+without a comment
+12:36:58 #193131 run b193131-1aeedf244bc3.3: 2s  Tphases=pr=0 end=1exit 0 
+12:36:58 #192401 run b192401-55e30ab9b541.3: 84s  Tphases=pr=0 refs=79 decide=80 lint=80 end=83exit 0 
+12:36:59 #193148 run b193148-3678b5b87197.3: 2s  Tphases=pr=0 end=2exit 0 skip: stale
+12:37:06 #191894 run b191894-ef1d46e7001f.3: 95s  Tphases=pr=0 refs=93 decide=94 lint=94 end=95exit 0 
+12:37:09 #193160 run b193160-1038e259d273.3: 2s  Tphases=pr=0 end=2exit 0 
+12:37:09 #193158 run b193158-10a1ed394150.3: 2s  Tphases=pr=0 end=2exit 0 
+12:37:09 #193163 run b193163-c697b92d2fe6-r1796990532.3: 2s  Tphases=pr=0 end=1exit 0 
+12:37:10 #193164 run b193164-4b5a90c67a30-r1796990426.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:37:11 #193086 run b193086-41e0fc5f8fbe.3: 85s  Tphases=pr=0 refs=84 decide=85 lint=85 end=85exit 0 REJECTED
+without a comment
+12:37:12 #193171 run b193171-5fa3bd096f1c.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:13 #193177 run b193177-0dff8b7437a6.3: 2s  Tphases=pr=0 end=1exit 0 
+12:37:13 #193187 run b193187-387c07105300.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:13 #193182 run b193182-18fbfcc59f38.3: 2s  Tphases=pr=0 end=1exit 0 
+12:37:13 #193196 run b193196-d6b57f1a453f.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:15 #193199 run b193199-200ae0270239.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:17 #193200 run b193200-2b662bf7640e.3: 2s  Tphases=pr=0 end=2exit 0 
+12:37:17 #193207 run b193207-e527f7e595e6.3: 2s  Tphases=pr=0 end=2exit 0 
+12:37:17 #193204 run b193204-7003d45e4197-r1796990637.3: 2s  Tphases=pr=0 end=2exit 0 
+12:37:18 #193214 run b193214-3dca24974487.3: 2s  Tphases=pr=1 end=2exit 0 
+12:37:21 #193222 run b193222-11898888e250.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:21 #193241 run b193241-f64e36e93618.3: 2s  Tphases=pr=0 end=2exit 0 
+12:37:22 #193247 run b193247-c9bd491cff95.3: 3s  Tphases=pr=0 end=2exit 0 
+12:37:23 #193250 run b193250-7c647ca3c4d7.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:37:25 #193269 run b193269-a0af2bd09e6c.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:37:26 #193255 run b193255-de4433afb539.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:28 #193278 run b193278-e45c84b9ee00.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:28 #193273 run b193273-b84418da120d.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:31 #193279 run b193279-18d7fcb85ce7-r1796991011.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:31 #193283 run b193283-e3825347d057.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:34 #193287 run b193287-f609d6eb5674.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:39 #193098 run b193098-33d68184f612.3: 83s  Tphases=pr=0 refs=82 decide=82 lint=82 end=83exit 0 
+12:37:42 #193308 run b193308-021d9115cf3d.3: 1s  Tphases=pr=0 end=1exit 0 
+12:37:51 #193310 run b193310-9d6d31805584.3: 5s  Tphases=pr=0 end=4exit 0 
+12:37:54 #193311 run b193311-888da55b8299-r1796990384.3: 1s  Tphases=pr=0 end=1exit 0 
+12:38:10 #193323 run b193323-2f0f44e654e2-r1796991142.3: 1s  Tphases=pr=1 prquery=1 end=1exit 0 
+12:38:12 #193328 run b193328-22c577dbcd59.3: 1s  Tphases=pr=0 end=1exit 0 
+12:38:20 #191881 run b191881-c7475075a5f0.3: 169s  Tphases=pr=0 prquery=1 refs=93 decide=93 lintprep=152 indexed=152 lint=161 earlyonmain=161 premerge=161 end=169exit 0 already on main
+12:38:20 #193121 run b193121-3cdd0f702516.3: 95s  Tphases=pr=0 refs=93 decide=93 lint=93 end=95exit 0 
+12:38:22 #193341 run b193341-d3ae4a4ebe40.3: 1s  Tphases=pr=0 end=1exit 0 
+12:38:45 #193237 run b193237-c80502580965-r1796990333.3: 86s  Tphases=pr=0 refs=84 decide=84 lint=84 end=85exit 0 
+12:38:45 #193233 run b193233-deff425b0ff2.3: 86s  Tphases=pr=0 refs=85 decide=85 lint=85 end=85exit 0 REJECTED
+without a comment
+12:38:46 #193272 run b193272-a4c13b2b141a-r1796990519.3: 80s  Tphases=pr=0 refs=79 decide=79 lint=79 end=79exit 0 REJECTED
+without a comment
+12:38:49 #193297 run b193297-4fb847b81b06.3: 74s  Tphases=pr=1 refs=73 decide=73 lint=73 end=74exit 0 REJECTED
+without a comment
+12:39:10 #193318 run b193318-2d9a1f90910a-r1796990462.3: 62s  Tphases=pr=0 refs=60 decide=61 lint=61 end=62exit 0 
+12:39:15 #193339 run b193339-ed9e9caa5d12.3: 62s  Tphases=pr=0 refs=62 decide=62 lint=62 end=62exit 0 REJECTED
+without a comment
+12:39:23 #193334 run b193334-6058406112f7.3: 70s  Tphases=pr=0 refs=69 decide=69 lint=69 end=70exit 0 
+12:39:24 #193346 run b193346-a4ec6b836b4e-r1796990688.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:39:25 #193356 run b193356-6efe7b8d8ee6.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:25 #193358 run b193358-f4ef3f9b82c4.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:25 #193361 run b193361-5fa146c08cb5.3: 2s  Tphases=pr=1 prquery=1 end=2exit 0 
+12:39:25 #193365 run b193365-6701d303edb4-r1796990835.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:25 #193367 run b193367-c8ddc36bc9d2.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:26 #193378 run b193378-05d0a9e97b71.3: 2s  Tphases=pr=0 end=2exit 0 
+12:39:26 #193398 run b193398-1312a6d6c7ab.3: 2s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:39:28 #193412 run b193412-1872b7a9d384.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:28 #193443 run b193443-4aa5f0cb134b.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:28 #193452 run b193452-3e8178e51ace.3: 2s  Tphases=pr=0 end=1exit 0 
+12:39:28 #193459 run b193459-8e0ed902e432.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:29 #193457 run b193457-603ee0533f17-r1796990454.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:29 #193461 run b193461-1d76045e1739.3: 2s  Tphases=pr=0 end=2exit 0 
+12:39:32 #193484 run b193484-805c0445c539.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:32 #193476 run b193476-49f10783e5df.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:32 #193488 run b193488-750f13870da0.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:32 #193494 run b193494-829597809772.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:32 #193509 run b193509-609c76556e27.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:35 #193537 run b193537-83ed71c3cf30.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:35 #193539 run b193539-d28041a2dc4d.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:35 #193538 run b193538-06bc5d6db997.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:36 #193549 run b193549-92db15fa8b5a.3: 0s  Tphases=pr=0 end=0exit 0 
+12:39:37 #193546 run b193546-3a7292dde413.3: 2s  Tphases=pr=0 end=1exit 0 
+12:39:38 #193550 run b193550-80e69908e19f.3: 0s  Tphases=pr=0 end=0exit 0 
+12:39:38 #193555 run b193555-974567d8d25b.3: 0s  Tphases=pr=0 end=0exit 0 
+12:39:39 #193568 run b193568-648615d25922.3: 0s  Tphases=pr=0 prquery=0 end=0exit 0 
+12:39:40 #193570 run b193570-75c275afc119.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:41 #193573 run b193573-85bff4406a0c.3: 1s  Tphases=pr=0 end=1exit 0 
+12:39:41 #193576 run b193576-0bcf6f65c4ed.3: 1s  Tphases=pr=0 end=1exit 0 
+12:40:21 #193591 run b193591-5ff147b06b33.3: 2s  Tphases=pr=0 prquery=1 end=2exit 0 
+12:40:39 #193521 run b193521-cfeff80bd455-r1796990652.3: 66s  Tphases=pr=0 refs=64 decide=65 lint=65 end=66exit 0 
+12:40:40 #193351 run b193351-1a090ad609b5-r1796990600.3: 76s  Tphases=pr=0 refs=75 decide=76 lint=76 end=76exit 0 REJECTED
+without a comment
+12:40:45 #193510 run b193510-1d71868c58f6-r1796990964.3: 74s  Tphases=pr=0 refs=72 decide=72 lint=73 end=73exit 0 REJECTED
+without a comment
+12:40:55 #193583 run b193583-faa4a75fc77c.3: 72s  Tphases=pr=0 refs=70 decide=71 lint=71 end=72exit 0 
+12:40:56 #193368 run b193368-2f1eef4e68f5.3: 92s  Tphases=pr=0 prquery=1 refs=39 decide=39 lintprep=83 indexed=84 lint=87 earlyonmain=87 premerge=87 end=92exit 0 already on main
+12:40:58 #193545 run b193545-d7ee07bab8f7-r1796990591.3: 83s  Tphases=pr=0 refs=82 decide=83 lint=83 end=83exit 0 REJECTED
+without a comment
+12:41:10 #193472 run b193472-f95bfd10e0c5-r1796990488.3: 99s  Tphases=pr=0 prquery=0 refs=89 decide=89 lintprep=92 indexed=93 lint=97 earlyonmain=97 premerge=97 end=99exit 0 already on main
+12:41:34 #193458 run b193458-29706d4d7342.3: 127s  Tphases=pr=0 prquery=1 refs=73 decide=74 lintprep=116 indexed=116 lint=123 earlyonmain=123 premerge=123 end=127exit 0 already on main
+12:41:38 queue: 42 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+12:40:22 #156274 run b156274-ed543b48287a-r1796984288.3: held (tools/merger_hold.txt), review slot left available
+12:41:39 #189125 run b189125-5aa1936aac00.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:41:39 #193599 run b193599-2e9987b85665-r1796990362.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:40 #193605 run b193605-9e5f59bc1c85.3: 1s  Tphases=pr=1 end=1exit 0 
+12:41:40 #193609 run b193609-bf4a27fcda7f.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:40 #193619 run b193619-ec6a2a6007f0-r1796990720.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:40 #193623 run b193623-bfa0bf802810.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:41 #193627 run b193627-c8f940cdd746.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:41 #193630 run b193630-b65bcb666da7.3: 2s  Tphases=pr=1 end=2exit 0 
+12:41:41 #193634 run b193634-1d792ed9625c-r1796990696.3: 2s  Tphases=pr=0 end=1exit 0 
+12:41:41 #193601 run b193601-8e0c11129943.3: 3s  Tphases=pr=0 end=3exit 0 
+12:41:43 #193642 run b193642-e73331b5975b.3: 1s  Tphases=pr=0 end=0exit 0 
+12:41:43 #193648 run b193648-2fd712d8ecc7.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:44 #193636 run b193636-1a4c5badc2a6.3: 2s  Tphases=pr=0 end=1exit 0 
+12:41:44 #193654 run b193654-5b2a83cb09f2.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:44 #193676 run b193676-7e73270ffa63.3: 2s  Tphases=pr=0 end=2exit 0 
+12:41:49 #193694 run b193694-66137705c4b3.3: 2s  Tphases=pr=0 end=1exit 0 
+12:41:49 #193708 run b193708-507403612091.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:50 #193703 run b193703-6b01d4014319.3: 3s  Tphases=pr=0 end=2exit 0 
+12:41:50 #193723 run b193723-db6a880cbbe6.3: 2s  Tphases=pr=0 end=2exit 0 
+12:41:54 #193740 run b193740-42076ed829bc.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:55 #193643 run b193643-13f5d1a7cf3f-r1796990360.3: 12s  Tphases=pr=0 refs=11 decide=11 lint=11 end=12exit 0 
+12:41:55 #193754 run b193754-0eb9a71c7fe0.3: 2s  Tphases=pr=0 prquery=1 end=2exit 0 
+12:41:58 #193772 run b193772-888876cf7671.3: 1s  Tphases=pr=0 end=1exit 0 
+12:41:58 #193774 run b193774-ad81f3e0a3ab.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:01 #193776 run b193776-511ca083c318.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:39 #193790 run b193790-f001373adaec.3: 32s  Tphases=pr=0 prquery=1 refs=20 decide=21 lintprep=26 indexed=26 lint=28 earlyonmain=28 premerge=28 end=32exit 0 already on main
+12:42:44 #193795 run b193795-40b00ab280d8.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:45 #193805 run b193805-fbdd4bd0bf2f.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:45 #193815 run b193815-aae470163b6a.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:47 #193682 run b193682-31af562302f0.3: 65s  Tphases=pr=0 refs=64 decide=65 lint=65 end=65exit 0 REJECTED
+without a comment
+12:42:47 #193603 run b193603-eceb609ba2f8-r1796990754.3: 69s  Tphases=pr=1 refs=67 decide=68 lint=68 end=69exit 0 
+12:42:47 #193833 run b193833-ffc38976a8ff.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:48 #193857 run b193857-f2984eecbbe7.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:51 #193651 run b193651-39395aaa02fd.3: 69s  Tphases=pr=0 refs=68 decide=69 lint=69 end=69exit 0 REJECTED
+without a comment
+12:42:57 #193873 run b193873-2bc059971990.3: 1s  Tphases=pr=0 end=1exit 0 
+12:42:59 #193872 run b193872-0cda4ebe6979.3: 4s  Tphases=pr=0 end=3exit 0 
+12:43:00 #193859 run b193859-4aeddf66f874.3: 4s  Tphases=pr=0 end=4exit 0 
+12:43:07 #193794 run b193794-5f38e3d1c9be.3: 25s  Tphases=pr=0 refs=22 decide=23 lint=23 end=24exit 0 
+12:43:16 #193635 run b193635-c769d717bb5a.3: 95s  Tphases=pr=0 refs=92 decide=93 lint=93 end=94exit 0 
+12:43:25 #193785 run b193785-da1f68ad9941.3: 86s  Tphases=pr=0 refs=83 decide=84 lint=84 end=85exit 0 
+12:43:29 #193896 run b193896-5d05ba2533c3.3: 1s  Tphases=pr=0 end=1exit 0 
+12:43:35 #193771 run b193771-3f7808d1b6c2-r1796990547.3: 99s  Tphases=pr=0 prquery=0 refs=82 decide=83 lintprep=90 indexed=91 lint=94 earlyonmain=95 premerge=95 end=98exit 0 already on main
+12:43:39 #193901 run b193901-a883c0819e51.3: 2s  Tphases=pr=0 end=1exit 0 
+12:43:41 #193905 run b193905-aa7703c21b60.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:43:44 #193910 run b193910-4cc75f2ba616.3: 1s  Tphases=pr=0 end=1exit 0 
+12:44:05 #193889 run b193889-dbc8bb1af305.3: 55s  Tphases=pr=0 prquery=1 refs=25 decide=26 lintprep=31 indexed=32 lint=36 earlyonmain=36 premerge=36 end=55exit 0 already on main
+12:44:09 #193918 run b193918-aac6c10f9520.3: 2s  Tphases=pr=0 end=1exit 0 
+12:44:14 #193931 run b193931-d4607b02b467.3: 1s  Tphases=pr=0 end=1exit 0 
+12:44:17 #190992 run b190992-6a1bd7fa0891.3: 774s  Tphases=pr=0 prquery=1 refs=78 decide=79 lintprep=134 indexed=135 lint=135 orderstart=135 orderclear=135 premerge=135 merged=772 end=774exit 0 merged by git
+12:44:18 #193197 run b193197-63aa921979cc.3: 425s  Tphases=pr=0 prquery=0 refs=91 decide=92 lintprep=97 indexed=97 lint=97 orderstart=97 orderclear=98 premerge=98 merged=422 end=423exit 0 merged by git
+12:44:18 #190620 run b190620-835d49d7318c.3: 793s  Tphases=pr=0 prquery=1 refs=92 decide=93 lintprep=107 indexed=108 lint=108 orderstart=108 orderclear=108 premerge=109 merged=791 end=793exit 0 merged by git
+12:44:19 #193878 run b193878-b9cd871d3317.3: 76s  Tphases=pr=0 refs=74 decide=74 lint=74 end=76exit 0 
+12:44:19 #192996 run b192996-dafd90efb099.3: 512s  Tphases=pr=0 prquery=1 refs=53 decide=54 lintprep=62 indexed=63 lint=63 orderstart=63 orderunknown=78 premerge=78 merged=510 end=512exit 0 merged by git
+12:44:19 #191337 run b191337-4fda2b1ab45a.3: 718s  Tphases=pr=0 prquery=1 refs=73 decide=73 lintprep=118 indexed=119 lint=119 orderstart=119 orderclear=119 premerge=119 merged=716 end=718exit 0 merged by git
+12:44:19 #191411 run b191411-9eba40c55209.3: 634s group commit: 23 merges fetch=138.435100178s build=4.936366590s push=20.057370763s builder=group prefetch-delta ordinary-early=0s prebuilt=21 slot=6 requests=23 Tphases=pr=0 prquery=1 refs=65 decide=65 lintprep=99 indexed=100 lint=100 orderstart=100 orderclear=100 premerge=100 merged=631 end=633exit 0 merged by git
+12:44:19 #190598 run b190598-a6820996a35f.3: 795s  Tphases=pr=0 prquery=1 refs=9 decide=9 lintprep=66 indexed=67 lint=68 orderstart=68 orderunknown=71 premerge=72 merged=793 end=794exit 0 merged by git
+12:44:19 #193001 run b193001-dae72c114bae.3: 513s  Tphases=pr=0 prquery=1 refs=90 decide=90 lintprep=167 indexed=169 lint=169 orderstart=169 orderclear=170 premerge=170 merged=511 end=513exit 0 merged by git
+12:44:20 #190614 run b190614-6d6a30d4dac8.3: 794s  Tphases=pr=0 prquery=1 refs=85 decide=85 lintprep=153 indexed=154 lint=154 orderstart=154 orderclear=154 premerge=154 merged=791 end=794exit 0 merged by git
+12:44:20 #191825 run b191825-f25d2e9f4579.3: 622s  Tphases=pr=0 prquery=0 refs=89 decide=90 lintprep=138 indexed=138 lint=138 orderstart=138 orderclear=138 premerge=138 merged=620 end=622exit 0 merged by git
+12:44:21 #191063 run b191063-ffb8b6e5727e.3: 765s  Tphases=pr=0 prquery=1 refs=92 decide=92 lintprep=176 indexed=177 lint=177 orderstart=177 orderclear=177 premerge=177 merged=761 end=765exit 0 merged by git
+12:44:21 #192361 run b192361-e52938559ee5.3: 526s  Tphases=pr=0 prquery=1 refs=81 decide=82 lintprep=141 indexed=142 lint=142 orderstart=142 orderclear=143 premerge=143 merged=524 end=525exit 0 merged by git
+12:44:21 #193364 run b193364-e5ae10719b4b-r1796990344.3: 298s  Tphases=pr=0 prquery=1 headref=29 refs=29 decide=30 lintprep=76 indexed=77 lint=86 orderstart=86 orderclear=86 premerge=86 merged=292 end=297exit 0 merged by git
+12:44:21 #192549 run b192549-c139527cc068-r1796990520.3: 521s  Tphases=pr=0 prquery=1 refs=93 decide=94 lintprep=100 indexed=103 lint=106 orderstart=106 orderclear=107 premerge=107 merged=516 end=521exit 0 merged by git
+12:44:22 #190979 run b190979-be10b488011f.3: 778s  Tphases=pr=0 prquery=1 refs=76 decide=77 lintprep=133 indexed=134 lint=134 orderstart=134 orderclear=134 premerge=134 merged=776 end=778exit 0 merged by git
+12:44:23 #191436 run b191436-f357743361a0.3: 637s  Tphases=pr=0 prquery=0 refs=92 decide=92 lintprep=100 indexed=101 lint=101 orderstart=101 orderclear=101 premerge=101 merged=633 end=636exit 0 merged by git
+12:44:23 #190603 run b190603-31c8f5c6108d.3: 799s  Tphases=pr=0 prquery=0 refs=86 decide=87 lintprep=142 indexed=142 lint=151 orderstart=151 orderclear=151 premerge=151 merged=790 end=797exit 0 merged by git
+12:44:23 #189268 run b189268-38d8119f039e.3: 854s  Tphases=pr=0 prquery=1 refs=93 decide=93 lintprep=145 indexed=146 lint=149 orderstart=149 orderclear=149 premerge=149 merged=848 end=854exit 0 merged by git
+12:44:23 #193870 run b193870-88c8f832b323.3: 88s  Tphases=pr=0 refs=84 decide=86 lint=86 end=86exit 0 REJECTED
+without a comment
+12:44:24 #193444 run b193444-afae88f3cb66.3: 298s  Tphases=pr=1 prquery=1 refs=78 decide=78 lintprep=121 indexed=121 lint=121 orderstart=121 orderclear=122 premerge=122 merged=292 end=298exit 0 merged by git
+12:44:25 #193285 run b193285-e9f58ddc72f5.3: 412s  Tphases=pr=0 prquery=1 refs=77 decide=77 lintprep=113 indexed=114 lint=114 orderstart=114 orderclear=114 premerge=115 merged=406 end=412exit 0 merged by git
+12:44:25 #191694 run b191694-a3b43ad62c28.3: 635s  Tphases=pr=0 prquery=1 refs=83 decide=84 lintprep=135 indexed=137 lint=137 orderstart=137 orderclear=137 premerge=138 merged=629 end=635exit 0 merged by git
+12:44:26 #193314 run b193314-33b70bab311d.3: 391s  Tphases=pr=0 prquery=1 refs=79 decide=80 lintprep=83 indexed=83 lint=92 orderstart=92 orderclear=92 premerge=93 merged=384 end=391exit 0 merged by git
+12:44:28 #192713 run b192713-0ad012d294ec-r1796990471.3: 528s  Tphases=pr=0 prquery=1 refs=77 decide=79 lintprep=139 indexed=140 lint=143 orderstart=143 orderclear=143 premerge=143 merged=520 end=528exit 0 merged by git
+12:44:30 #193720 run b193720-40d6ce3c95df.3: 162s  Tphases=pr=0 prquery=1 refs=71 decide=72 lintprep=142 indexed=143 lint=146 earlyonmain=146 premerge=146 end=162exit 0 already on main
+12:44:37 #193608 run b193608-71f81cfd4e6b.3: 178s  Tphases=pr=0 prquery=0 refs=92 decide=94 lintprep=170 indexed=171 lint=175 earlyonmain=175 premerge=175 end=178exit 0 already on main
+12:44:40 #193727 run b193727-fe56336f6c77.3: 167s  Tphases=pr=0 prquery=1 refs=79 decide=80 lintprep=154 indexed=155 lint=164 earlyonmain=164 premerge=164 end=167exit 0 already on main
+12:44:52 #193894 run b193894-01adc6b2ba4c-r1796990544.3: 93s  Tphases=pr=0 refs=91 decide=91 lint=91 end=92exit 0 
+12:45:05 #193684 run b193684-481469175281.3: 198s  Tphases=pr=1 prquery=2 refs=87 decide=88 lintprep=162 indexed=163 lint=167 earlyonmain=167 premerge=167 end=198exit 0 already on main
+12:45:06 #194000 run b194000-6c0af6483cdb.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:06 #194039 run b194039-032fef1f0dec.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:06 #194040 run b194040-892d38d4a0e6.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:06 #194073 run b194073-edb170433fbf.3: 2s  Tphases=pr=0 end=1exit 0 
+12:45:07 #194094 run b194094-e325e4574bf8.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:07 #194130 run b194130-0652db27d756.3: 2s  Tphases=pr=0 end=1exit 0 
+12:45:08 #194117 run b194117-61340fbb5a65.3: 3s  Tphases=pr=0 end=3exit 0 
+12:45:08 #194104 run b194104-aa1b669bdd40.3: 3s  Tphases=pr=0 end=3exit 0 
+12:45:08 #194133 run b194133-c300863a31e2.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:09 #194173 run b194173-57930b2a1a9f-r1796990551.3: 2s  Tphases=pr=1 end=2exit 0 
+12:45:09 #194159 run b194159-3b3dd873d2c4.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:09 #194166 run b194166-dfc872235fe6.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:09 #194174 run b194174-120931ac48ba.3: 2s  Tphases=pr=1 end=2exit 0 
+12:45:10 #194181 run b194181-4d2404423d03.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:11 #194198 run b194198-05b45c8d2d5b.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:11 #194139 run b194139-4b8fadd428bd.3: 4s  Tphases=pr=1 end=4exit 0 
+12:45:11 #194203 run b194203-e72d8702868b.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:14 #194222 run b194222-e5754a089231.3: 2s  Tphases=pr=0 prquery=0 end=1exit 0 
+12:45:14 #194220 run b194220-cd87381cd3d2.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:14 #194215 run b194215-010e6ba78f4d.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:15 #194233 run b194233-c32f3892e554.3: 3s  Tphases=pr=0 end=1exit 0 
+12:45:16 #194251 run b194251-06c466ac2cd2.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:17 #194277 run b194277-5931297a7dfa-r1796991028.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:17 #194298 run b194298-673fdf844178.3: 2s  Tphases=pr=0 prquery=1 end=2exit 0 
+12:45:17 #194287 run b194287-8099eb2148a4.3: 3s  Tphases=pr=0 end=2exit 0 
+12:45:19 #194301 run b194301-05948ed84857.3: 3s  Tphases=pr=0 end=2exit 0 
+12:45:19 #194303 run b194303-bc0c0f3caa2f.3: 3s  Tphases=pr=0 end=2exit 0 
+12:45:19 #194305 run b194305-f4c98cecf392.3: 4s  Tphases=pr=0 end=3exit 0 
+12:45:19 #194313 run b194313-1d09ac4bcf29.3: 3s  Tphases=pr=0 end=2exit 0 
+12:45:20 #194317 run b194317-5fd9775a4141.3: 3s  Tphases=pr=0 end=2exit 0 
+12:45:21 #193935 run b193935-ab1b87a35721.3: 64s  Tphases=pr=0 refs=60 decide=62 lint=62 end=63exit 0 
+12:45:28 #194349 run b194349-b26b67a61cb8.3: 3s  Tphases=pr=0 end=2exit 0 
+12:45:28 #194324 run b194324-66ee09104600.3: 3s  Tphases=pr=1 end=3exit 0 
+12:45:28 #194337 run b194337-13d7cd9cd3f3.3: 3s  Tphases=pr=1 end=3exit 0 
+12:45:28 #194362 run b194362-c90fcbfd5551.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:29 #194364 run b194364-fdd137b2529a.3: 2s  Tphases=pr=0 end=1exit 0 
+12:45:29 #194380 run b194380-cbded7c72f98.3: 2s  Tphases=pr=0 prquery=1 end=2exit 0 
+12:45:29 #194388 run b194388-fe35a6dcebd8.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:30 #194390 run b194390-f5698ceed010.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:30 #194393 run b194393-eecc9dce47de.3: 3s  Tphases=pr=0 end=1exit 0 
+12:45:30 #194403 run b194403-f7bf51e828aa.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:31 #194411 run b194411-5afdcd41ced5-r1796990585.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:33 #194433 run b194433-c9c7255dd84d.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:34 #194441 run b194441-ebc994eda52c.3: 2s  Tphases=pr=1 end=2exit 0 
+12:45:35 #194443 run b194443-0c203f116d95.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:36 #194458 run b194458-773d82f4a5bd.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:45:36 #194463 run b194463-b04d4881ea1c.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:39 #194134 run b194134-d59fabdf427e.3: 33s  Tphases=pr=0 refs=31 decide=32 lint=32 end=33exit 0 
+12:45:40 queue: 42 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+12:45:35 #156274 run b156274-ed543b48287a-r1796984288.3: held (tools/merger_hold.txt), review slot left available
+12:45:43 #194471 run b194471-1fa3b2070dd2.3: 1s  Tphases=pr=1 end=1exit 0 
+12:45:43 #194466 run b194466-70d8953249a1.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:43 #194484 run b194484-8ab8af53cd37.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:45:43 #194467 run b194467-4b706e6d6416.3: 2s  Tphases=pr=0 end=2exit 0 
+12:45:43 #194488 run b194488-40e323033329.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:43 #194478 run b194478-6c7c66132914.3: 2s  Tphases=pr=0 end=1exit 0 
+12:45:43 #194483 run b194483-00b1bc3c26ae.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:45 #194491 run b194491-e61ea4bdbd4d.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:45 #194489 run b194489-7e8dffcd9a4f.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:47 #194493 run b194493-5930aa51b5b6.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:48 #194500 run b194500-2ffc59f57eb3-r1796990671.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:45:48 #194508 run b194508-f115da63c9e1.3: 2s  Tphases=pr=0 end=1exit 0 
+12:45:48 #194504 run b194504-eb7d18de02e1.3: 2s  Tphases=pr=0 end=1exit 0 
+12:45:48 #194511 run b194511-56f84112f30c.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:45:50 #194528 run b194528-791ef7dad265-r1796990493.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:45:50 #194524 run b194524-e586b9a0a61d.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:52 #194529 run b194529-7d6690cd5442.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:52 #194547 run b194547-34dbd2831ca7.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:53 #193990 run b193990-977fb8daeb10-r1796990252.3: 91s  Tphases=pr=0 refs=89 decide=89 lint=89 end=90exit 0 
+12:45:53 #194551 run b194551-48272e7884e7.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:55 #194558 run b194558-0075a6a59b9a.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:56 #194577 run b194577-e90936aae17b.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:56 #194581 run b194581-2474ffa0902f.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:57 #194583 run b194583-41a5e3732ded.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:57 #194586 run b194586-34b68f75bec2.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:58 #194588 run b194588-58951aefc46a.3: 1s  Tphases=pr=0 end=1exit 0 
+12:45:59 #194596 run b194596-e9517e8d8523.3: 0s  Tphases=pr=0 end=0exit 0 
+12:46:00 #194609 run b194609-b333455156f8.3: 1s  Tphases=pr=0 end=1exit 0 
+12:46:05 #194394 run b194394-02fc78cccdda.3: 37s  Tphases=pr=0 refs=35 decide=36 lint=36 end=36exit 0 
+12:46:06 #194611 run b194611-1ba434a271e7.3: 1s  Tphases=pr=0 end=1exit 0 
+12:46:08 #194625 run b194625-f9ac30c406d6.3: 0s  Tphases=pr=0 end=0exit 0 
+12:46:13 #194623 run b194623-846c1296e1dc.3: 6s  Tphases=pr=0 end=6exit 0 
+12:46:14 #194648 run b194648-1e7820959743.3: 1s  Tphases=pr=0 end=1exit 0 
+12:46:15 #194649 run b194649-990a6baab2a8.3: 1s  Tphases=pr=0 end=1exit 0 
+12:46:16 #194650 run b194650-47c53ca1cdb3.3: 0s  Tphases=pr=0 end=0exit 0 
+12:46:18 #194652 run b194652-da77fb590699.3: 1s  Tphases=pr=0 end=1exit 0 
+12:46:18 #194670 run b194670-5c74f4d0730d.3: 1s  Tphases=pr=0 end=1exit 0 
+12:46:18 #194712 run b194712-2e8da1631b6c.3: 1s  Tphases=pr=0 end=1exit 0 
+12:46:20 #194718 run b194718-b1ac06041182.3: 1s  Tphases=pr=0 end=0exit 0 
+12:46:21 #194725 run b194725-a1a31196ff5d.3: 0s  Tphases=pr=0 end=0exit 0 
+12:46:24 #194064 run b194064-9ddacd406b54.3: 80s  Tphases=pr=0 refs=79 decide=80 lint=80 end=80exit 0 REJECTED
+without a comment
+12:46:24 #194442 run b194442-53a40be9d4a7.3: 52s  Tphases=pr=0 refs=50 decide=50 lint=50 end=51exit 0 
+12:46:27 #194129 run b194129-4b19daf2ae05.3: 82s  Tphases=pr=0 refs=80 decide=81 lint=81 end=81exit 0 REJECTED
+without a comment
+12:46:27 #193874 run b193874-625379cc751a.3: 207s  Tphases=pr=0 prquery=0 refs=80 decide=81 lintprep=172 indexed=173 lint=175 earlyonmain=175 premerge=175 end=206exit 0 already on main
+12:46:37 #194016 run b194016-82dd7691b880.3: 94s  Tphases=pr=0 refs=92 decide=92 lint=92 end=93exit 0 
+12:46:38 #194004 run b194004-bbd34f7afb1e.3: 95s  Tphases=pr=1 refs=95 decide=95 lint=95 end=95exit 0 REJECTED
+without a comment
+12:46:40 #194184 run b194184-eaa51370f18f-r1796990330.3: 92s  Tphases=pr=0 refs=92 decide=92 lint=92 end=92exit 0 REJECTED
+without a comment
+12:46:42 #194199 run b194199-c6ccf9d87c58.3: 94s  Tphases=pr=1 refs=94 decide=94 lint=94 end=94exit 0 REJECTED
+without a comment
+12:46:48 #194549 run b194549-160c9e1965a8.3: 56s  Tphases=pr=0 refs=55 decide=56 lint=56 end=56exit 0 
+12:47:06 #194422 run b194422-0dc5e37d43c5.3: 95s  Tphases=pr=0 refs=93 decide=94 lint=94 end=94exit 0 REJECTED
+without a comment
+12:47:07 #194429 run b194429-8db782b15a5e.3: 95s  Tphases=pr=0 refs=93 decide=94 lint=94 end=95exit 0 
+12:47:09 #194465 run b194465-87c61c69b96a.3: 95s  Tphases=pr=1 refs=94 decide=95 lint=95 end=95exit 0 REJECTED
+without a comment
+12:47:16 #194253 run b194253-697fcbe07ca0.3: 123s  Tphases=pr=0 prquery=1 refs=92 decide=92 lintprep=111 indexed=112 lint=117 earlyonmain=117 premerge=117 end=122exit 0 already on main
+12:47:20 #194418 run b194418-f2b79291e3b2.3: 111s  Tphases=pr=0 prquery=1 refs=92 decide=93 lintprep=101 indexed=103 lint=106 earlyonmain=107 premerge=107 end=110exit 0 already on main
+12:47:21 #194523 run b194523-9a925b596a3a.3: 94s  Tphases=pr=0 refs=93 decide=93 lint=93 end=94exit 0 
+12:47:24 #194545 run b194545-c99a45e3ffbf.3: 93s  Tphases=pr=0 refs=92 decide=93 lint=93 end=93exit 0 REJECTED
+without a comment
+12:47:26 #194066 run b194066-424dc486b5d7.3: 142s  Tphases=pr=0 prquery=1 refs=92 decide=92 lintprep=128 indexed=130 lint=139 earlyonmain=139 premerge=139 end=142exit 0 already on main
+12:47:26 #194553 run b194553-2ee79d7af6b0.3: 92s  Tphases=pr=0 refs=92 decide=92 lint=92 end=92exit 0 REJECTED
+without a comment
+12:47:34 #194532 run b194532-835641cbd7b0.3: 104s  Tphases=pr=0 prquery=0 refs=78 decide=79 lintprep=86 indexed=87 lint=92 earlyonmain=93 premerge=93 end=103exit 0 already on main
+12:47:36 #193917 run b193917-b085aa40e04e.3: 226s  Tphases=pr=0 prquery=1 refs=96 decide=97 end=226exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    base64: error: invalid input
+    Tphases=pr=0 prquery=1 refs=96 decide=97 end=226
+12:47:36 #193917 run b193917-b085aa40e04e.3: worker failed before a decision, retained for retry
+12:47:40 #194615 run b194615-2e088af06cd8.3: 95s  Tphases=pr=0 refs=93 decide=94 lint=94 end=95exit 0 
+12:47:42 #194261 run b194261-175219064a32.3: 148s  Tphases=pr=0 prquery=1 refs=92 decide=93 lintprep=142 indexed=143 lint=144 earlyonmain=144 premerge=144 end=148exit 0 already on main
+12:47:43 #194723 run b194723-d0c6f9f0f152.3: 83s  Tphases=pr=0 refs=82 decide=82 lint=82 end=83exit 0 REJECTED
+without a comment
+12:47:52 #194309 run b194309-7e442e9f9303.3: 156s  Tphases=pr=0 prquery=1 refs=93 decide=93 lintprep=116 indexed=117 lint=125 earlyonmain=125 premerge=125 end=156exit 0 already on main
+12:47:56 #194715 run b194715-1d2fb6473b47.3: 97s  Tphases=pr=0 prquery=1 refs=56 decide=57 lintprep=64 indexed=64 lint=67 earlyonmain=67 premerge=67 end=97exit 0 already on main
+12:48:00 #193991 run b193991-68d53761b74a.3: 176s  Tphases=pr=0 prquery=1 refs=45 decide=45 lintprep=149 indexed=151 lint=153 earlyonmain=153 premerge=153 end=176exit 0 already on main
+12:48:33 #194647 run b194647-725e254b2e8e.3: 140s  Tphases=pr=0 prquery=1 refs=92 decide=92 lintprep=134 indexed=135 lint=138 earlyonmain=138 premerge=138 end=140exit 0 already on main
+12:48:39 #193986 run b193986-93ce043976a7.3: 257s  Tphases=pr=1 prquery=2 refs=57 decide=58 lintprep=224 indexed=225 lint=227 earlyonmain=227 premerge=227 end=257exit 0 already on main
+12:48:46 #193589 run b193589-5a9d43b09602.3: 543s group commit: 7 merges fetch=76.832590759s build=2.360998966s push=29.936806169s builder=group prefetch-delta ordinary-early=0s prebuilt=0 slot=32 requests=7 Tphases=pr=0 prquery=0 refs=69 decide=69 lintprep=108 indexed=108 lint=108 orderstart=108 orderclear=108 premerge=109 merged=543 end=543exit 0 merged by git
+12:48:46 #193769 run b193769-48fc18c87278.3: 412s  Tphases=pr=0 prquery=1 refs=81 decide=82 lintprep=155 indexed=156 lint=156 orderstart=156 orderclear=156 premerge=157 merged=412 end=412exit 0 merged by git
+12:48:49 #193886 run b193886-ad35ca75631a.3: 347s  Tphases=pr=0 prquery=0 refs=74 decide=75 lintprep=111 indexed=111 lint=111 orderstart=111 orderclear=111 premerge=111 merged=346 end=346exit 0 merged by git
+12:48:50 #193898 run b193898-ed1c25704d79.3: 314s  Tphases=pr=0 prquery=1 refs=64 decide=65 lintprep=104 indexed=106 lint=115 orderstart=115 orderclear=116 premerge=116 merged=313 end=314exit 0 merged by git
+12:48:51 #193515 run b193515-9dcfa369c7f1.3: 558s  Tphases=pr=0 prquery=0 refs=81 decide=82 lintprep=120 indexed=120 lint=120 orderstart=120 orderclear=120 premerge=121 merged=556 end=558exit 0 merged by git
+12:48:52 #193858 run b193858-d46acd65d98b.3: 366s  Tphases=pr=0 prquery=1 refs=34 decide=35 lintprep=107 indexed=107 lint=108 orderstart=108 orderclear=108 premerge=108 merged=363 end=366exit 0 merged by git
+12:48:55 #193865 run b193865-484d5a94f39e.3: 360s  Tphases=pr=0 prquery=1 refs=94 decide=95 lintprep=181 indexed=182 lint=185 orderstart=185 orderclear=185 premerge=185 merged=355 end=360exit 0 merged by git
+12:49:03 #194608 run b194608-53670ade19bd.3: 184s  Tphases=pr=0 prquery=0 refs=82 decide=82 end=184exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    base64: error: invalid input
+    Tphases=pr=0 prquery=0 refs=82 decide=82 end=184
+12:49:03 #194608 run b194608-53670ade19bd.3: worker failed before a decision, retained for retry
+12:49:24 #194635 run b194635-879e05c32a7e.3: 196s  Tphases=pr=0 prquery=1 refs=92 decide=92 lintprep=158 indexed=159 lint=164 earlyonmain=164 premerge=164 end=196exit 0 already on main
+12:49:45 #194755 run b194755-2eaa8720a04b.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:46 #194757 run b194757-c54973107baf.3: 1s  Tphases=pr=1 prquery=1 end=1exit 0 
+12:49:46 #194776 run b194776-250a71f3891a.3: 1s  Tphases=pr=0 prquery=0 end=0exit 0 
+12:49:46 #194781 run b194781-1d9e72f62a61.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:46 #194784 run b194784-5e861ee40fe1.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:46 #194821 run b194821-4d3dbf620c0e.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:46 #194819 run b194819-4d0d5ab225da.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:47 #194822 run b194822-29b55a6e236f.3: 2s  Tphases=pr=0 end=1exit 0 
+12:49:47 #194865 run b194865-5d2def9205e9.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:48 #194870 run b194870-600d6ec64b35.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:48 #194880 run b194880-2a7391a549cf.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:48 #194886 run b194886-3eba2d6ee299.3: 2s  Tphases=pr=0 end=1exit 0 
+12:49:48 #194888 run b194888-8448a7f5ff34.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:49 #194900 run b194900-3a16cb74fdf3.3: 2s  Tphases=pr=0 end=1exit 0 
+12:49:49 #194904 run b194904-f84f9d9f2abe.3: 2s  Tphases=pr=0 end=2exit 0 
+12:49:49 #194891 run b194891-7751421abd3e.3: 2s  Tphases=pr=0 end=2exit 0 
+12:49:50 #194921 run b194921-54d214606aef.3: 2s  Tphases=pr=0 end=1exit 0 
+12:49:50 #194926 run b194926-71fd894c04d0.3: 2s  Tphases=pr=0 end=1exit 0 
+12:49:50 #194906 run b194906-7a4dbcd5d767.3: 3s  Tphases=pr=0 end=2exit 0 
+12:49:50 #194954 run b194954-81edc5a8c43c.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+12:49:51 #194973 run b194973-cf3810254bb7.3: 2s  Tphases=pr=0 end=1exit 0 
+12:49:51 #194983 run b194983-1a42f26b1837.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:51 #194988 run b194988-b79a6a086a80.3: 1s  Tphases=pr=0 end=1exit 0 
+12:49:54 #194972 run b194972-05db38b96ba0.3: 5s  Tphases=pr=0 end=4exit 0 
